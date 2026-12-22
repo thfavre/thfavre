@@ -8,23 +8,23 @@
 </p>
 --->
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=600&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi%2C+I+am+Thomas!;A+computer+science+student;Who+love+to+learn+new+stuff+%5E%5E" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=3000&pause=600&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hi%2C+I+am+Thomas!;Software+engineer+at+Atreon;Always+learning+new+stuff+%5E%5E" alt="Typing SVG" /></a>
 </p>
 
 <br>
 
 
-## <picture><img src = "https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/about_me.gif" width = 50px></picture> **About me**
+## 👨‍💻 **About me**
 
 <div style="line-height:150%;">
     <br>
 </div>
 
-- Currently studying at [42 Lausanne](https://www.42lausanne.ch/)
-- Doing an **internship at [DETECTRA](https://atreon.ch/our-solutions/)**, a remote monitoring system for inflammatory arthritis
-
+- **Software engineer at [Atreon](https://atreon.ch/)**, building digital health solutions for inflammatory arthritis
+- Previously studied at [42 Lausanne](https://www.42lausanne.ch/)
 - AI enthusiast
 - Passionate about **climbing**
+- Enjoy building **electronics projects** in my free time, mostly with Raspberry Pi and ESP32
 
 
 <br><br>
@@ -45,9 +45,7 @@
 	</div>
 	--->
 	<p>
-	  <a href="https://skillicons.dev">	
-		<img height="32"src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=light" />
-	  </a>
+	  <a href="https://skillicons.dev"><img height="32" src="https://skillicons.dev/icons?i=ts,python,c,cpp,java&theme=light" /></a>
 	</p>
 
 <br>
@@ -61,9 +59,9 @@
 	<img height="32" width="32" src="https://user-images.githubusercontent.com/25181517/193427941-9437dbbe-376f-40dc-9573-0ef5c02a26a7.png" />
 	--->
 	<p>
-	  <a href="https://skillicons.dev">	
-		<img height="32"src="https://skillicons.dev/icons?i=vscode,git,unity&theme=light" />
-	  </a>
+	  <a href="https://skillicons.dev"><img height="32" src="https://skillicons.dev/icons?i=vscode,git,unity,raspberrypi&theme=light" /></a>
+	  <img height="32" src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+	  <img height="32" src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
 	</p>	
 	
  
@@ -86,14 +84,11 @@
 <br><br>
 
 
-## <img src="https://github.com/0xAbdulKhalid/0xAbdulKhalid/raw/main/assets/mdImages/handshake.gif" width ="80"><b> Contact me! </b>
+## 🤝 <b>Contact me!</b>
 
 <div style="line-height:150%;">
     <br>
 </div>
 
-<a href="https://www.linkedin.com/in/thomas-favre-suisse" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt=fiverr style="margin-bottom: 5px;"/>
-<a href="https://www.fiverr.com/th0mas___" target="_blank">
-<img src="https://img.shields.io/badge/fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt=fiverr style="margin-bottom: 5px;"/>
-	
+<a href="https://www.linkedin.com/in/thomas-favre-suisse" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" style="margin-bottom: 5px;"/></a>
+<a href="https://www.fiverr.com/th0mas___" target="_blank"><img src="https://img.shields.io/badge/fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" style="margin-bottom: 5px;"/></a>
